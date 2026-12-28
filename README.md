@@ -1,231 +1,226 @@
 # 🛒 AI Retail Intelligence Dashboard
 
+### 📊 Retail Sales Analytics & Business Intelligence Project
+
+An interactive retail sales analytics dashboard developed using
+**Python, MySQL, Streamlit, Pandas, and Plotly**.
+
+This project transforms retail transaction data into meaningful
+business insights through data cleaning, SQL analysis,
+interactive visualisations, and business reporting.
+
+---
+
 ## 📌 Project Overview
 
-AI Retail Intelligence is an end-to-end Retail Sales Data Analytics project developed using Python, MySQL, Streamlit, and Plotly.
+The AI Retail Intelligence Dashboard is a data analytics project
+designed to analyse retail sales performance, understand customer
+behaviour, identify revenue trends, and support data-driven
+business decisions.
 
-The project processes retail transaction data, stores cleaned records in a MySQL database, performs SQL-based business analysis, and presents insights through an interactive dashboard.
+The dashboard provides interactive filters, business KPIs,
+sales visualisations, and downloadable reports.
 
-The dashboard helps users understand sales performance, customer activity, product demand, and country-wise revenue.
+---
 
-## 🎯 Project Objectives
+## 🚀 Key Features
 
-- Clean and preprocess retail transaction data.
-- Store processed data in a MySQL database.
-- Analyse sales performance using SQL.
-- Identify top-selling products.
-- Analyse country-wise revenue.
-- Track monthly sales trends.
-- Build an interactive business intelligence dashboard.
-- Generate automated business insights.
-- Export sales reports as CSV files.
+- 📊 Interactive retail sales dashboard
+- 💰 Revenue and order analysis
+- 👥 Customer analytics
+- 📈 Monthly sales performance
+- 🌍 Country-wise revenue analysis
+- 🛍️ Top-selling product insights
+- 🔍 Year and country filters
+- 📉 Business performance KPIs
+- 📥 Downloadable business reports
+- 🗄️ MySQL database integration
+
+---
 
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
 |------------|---------|
 | Python | Data processing and analysis |
-| Pandas | Data cleaning and transformation |
+| Pandas | Data cleaning and manipulation |
 | MySQL | Database management |
-| MySQL Connector | Python and MySQL integration |
 | SQL | Business data analysis |
-| Streamlit | Interactive dashboard |
-| Plotly | Data visualisation |
+| Streamlit | Interactive dashboard development |
+| Plotly | Interactive data visualisation |
 | VS Code | Development environment |
+| GitHub | Version control and portfolio |
+
+---
+
+## 📊 Dashboard Performance Overview
+
+The dashboard displays the following business metrics:
+
+| Business Metric | Value |
+|-----------------|-------|
+| Total Revenue | 10,642,110.80 |
+| Total Orders | 19,960 |
+| Total Customers | 4,338 |
+| Sales Records | 524,878 |
+| Average Order Value | 533.17 |
+
+*Metrics shown are from the dataset loaded in the dashboard.*
+
+---
+
+## 📈 Dashboard Visualisations
+
+### 1. Business Performance Overview
+
+Displays important business KPIs:
+
+- Total Revenue
+- Total Orders
+- Total Customers
+- Sales Records
+- Average Order Value
+
+### 2. Monthly Sales Performance
+
+Visualises monthly revenue trends to identify
+sales growth, fluctuations, and performance patterns.
+
+### 3. Top 10 Countries by Revenue
+
+Compares sales revenue across different countries
+to identify high-performing markets.
+
+### 4. Smart Business Insights
+
+Highlights important findings, including:
+
+- Highest revenue-generating country
+- Best-selling products
+- Highest sales month
+- Average order value
+
+### 5. Detailed Business Reports
+
+Provides business reports with downloadable
+sales and product analysis.
+
+---
+
+📄 [View Full Dashboard PDF](AI%20Retail%20Intelligence.pdf)
+
+The dashboard PDF includes:
+
+- Business Performance Overview
+- Monthly Revenue Trend
+- Top 10 Countries by Revenue
+- Smart Business Insights
+- Detailed Business Reports
+- Download Reports Section
+
+---
 
 ## 📁 Project Structure
 
 ```text
 AI_RETAIL_INTELLIGENCE/
 │
-├── data/
-│   ├── raw/
-│   └── processed/
-│       ├── retail_cleaned.csv
-│       ├── retail_excluded.csv
-│       ├── monthly_sales.csv
-│       └── top_countries.csv
-│
+├── dashboard.py
 ├── main.py
 ├── import_mysql.py
-├── dashboard.py
 ├── retail_sales_analysis.sql
-└── README.md
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── AI Retail Intelligence.pdf
 ```
 
-## 🔄 Project Workflow
+**Note:** Large datasets are maintained locally
+and are not included in this GitHub repository.
 
-### 1. Data Cleaning
+---
 
-Retail transaction data is cleaned and processed using Python and Pandas.
+## ⚙️ How to Run the Project
 
-The data preparation process includes:
-
-- Handling missing values.
-- Processing invoice dates.
-- Identifying cancelled transactions.
-- Calculating sales revenue.
-- Preparing cleaned retail data.
-- Generating monthly and country-wise reports.
-
-Output files are stored in the `data/processed/` folder.
-
-### 2. MySQL Database Integration
-
-A MySQL database named `ai_retail_intelligence` is created.
-
-The cleaned dataset is imported into the `retail_sales` table using Python and MySQL Connector.
-
-**Total Imported Records: 524,878**
-
-### 3. SQL Business Analysis
-
-SQL queries are used to analyse:
-
-- Total sales revenue
-- Total orders
-- Total customers
-- Top-selling products
-- Top countries by revenue
-- Monthly sales trends
-- Average order value
-- Cancelled orders
-- Year-wise revenue
-
-The SQL queries are saved in:
-
-`retail_sales_analysis.sql`
-
-### 4. Interactive Dashboard
-
-The Streamlit dashboard provides:
-
-- Business performance KPI cards
-- Total revenue analysis
-- Total orders and customers
-- Monthly sales trend charts
-- Top 10 countries by revenue
-- Top 10 selling products
-- Year and country filters
-- Automated business insights
-- Downloadable CSV reports
-
-## 📊 Project Results
-
-| Business Metric | Result |
-|-----------------|--------|
-| Total Records | 524,878 |
-| Total Revenue | 10,642,110.80 |
-| Total Orders | 19,960 |
-| Total Customers | 4,338 |
-| Average Order Value | 533.17 |
-
-These results represent the complete dataset without additional year or country filters.
-
-## 💡 Key Business Insights
-
-### 🌍 Country Performance
-
-The United Kingdom generates the highest sales revenue in the dataset.
-
-### 🛍️ Product Performance
-
-PAPER CRAFT, LITTLE BIRDIE is the top-selling product by quantity.
-
-### 📈 Monthly Sales
-
-November 2011 recorded the highest monthly sales revenue.
-
-### 👥 Customer Analysis
-
-The dataset contains 4,338 unique customers in the non-cancelled sales analysis.
-
-## 🚀 How to Run the Project
-
-### Step 1: Install Dependencies
-
-Open the project folder in VS Code.
-
-Run:
+### Step 1: Clone the Repository
 
 ```bash
-python -m pip install pandas mysql-connector-python streamlit plotly
+git clone https://github.com/shruti10it/AI_RETAIL_INTELLIGENCE.git
 ```
 
-### Step 2: Configure MySQL
-
-Create the database:
-
-```sql
-CREATE DATABASE IF NOT EXISTS ai_retail_intelligence;
-```
-
-Create the `retail_sales` table with the columns required by `import_mysql.py`.
-
-### Step 3: Process Retail Data
-
-Run:
+### Step 2: Open the Project Directory
 
 ```bash
-python main.py
+cd AI_RETAIL_INTELLIGENCE
 ```
 
-This generates the cleaned retail data and summary reports.
-
-### Step 4: Import Data into MySQL
-
-Run:
+### Step 3: Install Dependencies
 
 ```bash
-python import_mysql.py
+pip install -r requirements.txt
 ```
 
-Enter the MySQL password when prompted.
+### Step 4: Configure MySQL
 
-### Step 5: Launch Dashboard
+Set up a local MySQL database and import the
+required retail sales dataset.
 
-Run:
+Configure the database connection according
+to your local MySQL setup.
+
+### Step 5: Run the Dashboard
 
 ```bash
 python -m streamlit run dashboard.py
 ```
 
-The dashboard opens in a web browser.
+### Step 6: Open the Dashboard
 
-Enter the MySQL password in the dashboard sidebar to load the reports.
+Open the local Streamlit address displayed
+in the terminal.
 
-## 🔐 Security Notes
-
-- Do not hardcode MySQL passwords.
-- Do not upload passwords or credentials to GitHub.
-- Review datasets before publishing them.
-- Avoid uploading customer-level personal information.
-- Use environment variables or secure secrets management for deployment.
-
-## 🔮 Future Improvements
-
-- Sales forecasting using machine learning.
-- Customer segmentation.
-- Product recommendation analysis.
-- Advanced inventory insights.
-- Automated anomaly detection.
-- Cloud dashboard deployment.
-
-## ✅ Project Status
-
-**Core project completed and dashboard tested successfully.**
-
-The project demonstrates practical skills in:
-
-- Python programming
-- Data cleaning
-- SQL analytics
-- Database integration
-- Business intelligence
-- Interactive dashboard development
-- Data visualisation
+**Note:** The MySQL database and required datasets
+must be available for the dashboard to work.
 
 ---
 
-⭐ AI Retail Intelligence Dashboard  
-Built using Python, MySQL, Streamlit, and Plotly.
+## 💡 Business Insights
+
+The dashboard helps identify:
+
+- Revenue trends over time
+- High-performing sales regions
+- Popular retail products
+- Customer purchasing patterns
+- Business performance opportunities
+
+These insights can support better
+business planning and decision-making.
+
+---
+
+## 🎯 Project Objectives
+
+- Analyse retail transaction data
+- Clean and transform raw datasets
+- Perform SQL-based business analysis
+- Develop an interactive analytics dashboard
+- Visualise important business KPIs
+- Generate actionable business insights
+
+---
+
+## 👩‍💻 Author
+
+**Shruti Kumari**
+
+Aspiring Data Analyst
+
+### 🔗 GitHub Profile
+
+https://github.com/shruti10it
+
+---
+
+⭐ If you find this project interesting,
+consider starring the repository!
