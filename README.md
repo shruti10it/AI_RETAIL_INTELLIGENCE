@@ -1,5 +1,33 @@
 # 🛒 AI Retail Intelligence Dashboard
 
+## 🚀 Live Project Demo
+
+### 📊 AI Retail Intelligence | Excel & CSV Analytics Dashboard
+
+**🌐 https://shruti-ai-retail-analytics.streamlit.app/**
+
+🔗 https://shruti-ai-retail-analytics.streamlit.app/
+
+Experience the AI Retail Intelligence Dashboard online.
+
+The live application allows users to:
+
+- Upload Excel and CSV datasets.
+- Explore interactive retail analytics.
+- Analyse sales, revenue, and product performance.
+- Identify top-performing products and categories.
+- Generate automatic rule-based business insights.
+- Analyse monthly sales trends and revenue growth.
+- Download analytical reports.
+
+**No MySQL database connection is required for this live demo.**
+
+> **Note:** This application is hosted on Streamlit Community Cloud.
+> If the application is sleeping due to inactivity, click
+> **"Yes, get this app back up!"** to launch the dashboard.
+
+---
+
 ## 📌 Project Overview
 
 AI Retail Intelligence is an end-to-end Retail Sales Data Analytics
@@ -512,7 +540,6 @@ and the location of the Python file.
 - Product recommendation analysis
 - Advanced inventory insights
 - Automated anomaly detection
-- Cloud dashboard deployment
 - Advanced interactive filters
 - Additional business intelligence reports
 
@@ -521,6 +548,8 @@ and the location of the Python file.
 ## ✅ Project Status
 
 **Core retail analytics project completed.**
+
+**Excel/CSV Dashboard deployed on Streamlit Community Cloud.**
 
 The following features have been tested locally:
 
@@ -543,6 +572,7 @@ The project demonstrates practical skills in:
 - Interactive dashboard development
 - Data visualisation
 - Report generation
+- Cloud application deployment
 
 ---
 
@@ -557,6 +587,10 @@ business intelligence dashboards.
 
 The Excel/CSV dashboard also allows users to perform
 custom analysis without requiring a database connection.
+
+### 🌐 Live Dashboard
+
+**https://shruti-ai-retail-analytics.streamlit.app/**
 
 ---
 
